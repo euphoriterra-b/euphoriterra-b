@@ -1,16 +1,23 @@
-## Hi there 👋
+# E U P H O R I T E R R A — B
 
-<!--
-**euphoriterra-b/euphoriterra-b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`[ MISSION LOG ]` • `[ CLASS-M EXOPLANET ]` • `[ DEEP SPACE ]`
 
-Here are some ideas to get you started:
+```text
+PLANETARY-OUTPOST // EUPHORITERRA-B
+├── planetary_data/ [SCANNING]
+│   ├── class.dat        # Terrestrial world • Habitable zone
+│   ├── coords.nav       # Surface & orbital grid • Uncharted sector
+│   └── surface.map      # Ocean-dominated • Viable landmasses
+├── sys_core/
+│   ├── kernel.bin       # Autonomous flight control & fault tolerance
+│   ├── blackbox.log     # Anomaly, test & telemetry recorder
+│   └── perimeter.sec    # Hardened perimeter & isolated environment
+├── mission/
+│   └── directive.txt    # Systems automation & payload deployment
+└── comms/
+    └── uplink.sh        # Open uplink channel for transmissions (Issues / PRs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> status.log
+[OK] All subsystems nominal. Surface & orbital grid locked.
+[INFO] Autonomous operations active. Standing by for incoming signals...
+```
